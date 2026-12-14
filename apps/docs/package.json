@@ -9,10 +9,10 @@
     "build:mdx": "content-collections build",
     "bundle-analyzer": "cross-env ANALYZE=true pnpm run build",
     "clean": "rm -rf .next .turbo .content-collections",
-    "dev": "next dev --turbo -p 3002",
+    "dev": "next dev --turbo -p 7474",
     "lint": "eslint . --max-warnings 0",
     "lint:fix": "eslint --fix .",
-    "start": "next start -p 3002",
+    "start": "next start -p 7474",
     "type-check": "tsc --noEmit"
   },
   "dependencies": {

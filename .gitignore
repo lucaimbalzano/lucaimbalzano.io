@@ -49,3 +49,8 @@ next-env.d.ts
 *io.pub
 *.io.pub
 *ssh_key_*.io*
+
+# Generated files
+tsup.config.bundled_*.mjs
+apps/docs/AGENTS.md
+apps/docs/CLAUDE.md

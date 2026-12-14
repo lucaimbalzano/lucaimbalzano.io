@@ -20,7 +20,7 @@ To start the local development server, run:
 
 ```sh
 pnpm dev
-This will start the Next.js app on http://localhost:3002.
+This will start the Next.js app on http://localhost:7474.
 ```
 
 ## Building the Project

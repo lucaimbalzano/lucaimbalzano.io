@@ -22,12 +22,13 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 <details>
 <summary>### ✧ Core Technologies</summary>
 
-- Next.js 15 with App Router
+- Next.js 16 with App Router
 - TypeScript with strict configuration
-- Tailwind CSS for styling
+- Tailwind CSS 4 for styling
 - MDX for content
 - Drizzle ORM
 - I18n for internationalization support
+
 </details>
 
 <details>
@@ -40,6 +41,7 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 - Shiki for code syntax highlighting
 - Motion for animations
 - Table of contents for blog posts
+
 </details>
 
 <details>
@@ -51,6 +53,7 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 - Blog post search
 - RSS feed
 - Sitemap
+
 </details>
 
 <details>
@@ -59,6 +62,7 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 - Lighthouse score of nearly 100
 - SEO optimized with meta tags and JSON-LD
 - Open graph images using `next/og`
+
 </details>
 
 <details>
@@ -72,6 +76,7 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 - Conventional commit lint
 - CSpell for spell checking
 - Auto refresh for MDX
+
 </details>
 
 <details>
@@ -82,11 +87,12 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 - Upstash for API rate limiting
 - t3-env for environment variables
 - Umami Analytics
+
 </details>
 
 <details>
 <summary>### ✧ Email Templates</summary>
-  
+
 #### Comment Notification
 
 <div align="center">
@@ -102,8 +108,8 @@ Welcome to the monorepo of my personal blog! This repository houses the code for
 
 ## ✢ Requirements
 
-- Node, recommended `>=22` with [corepack](https://nodejs.org/api/corepack.html) enabled
-- pnpm, recommended `>=9`
+- Node 26 LTS, the version pinned in [`.nvmrc`](.nvmrc) (run `nvm use`); `>=24` is the minimum
+- pnpm 9, installed with `npm install -g pnpm@9` (Node 25 and later no longer ship corepack)
 - [Visual Studio Code](https://code.visualstudio.com/) with [recommended extensions](.vscode/extensions.json)
 - Optionally [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)
 

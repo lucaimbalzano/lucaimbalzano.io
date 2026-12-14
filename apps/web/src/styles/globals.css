@@ -53,3 +53,11 @@ html:not(.dark) .about-page {
 html:not(.dark) .about-page .prose {
   --tw-prose-body: #000;
 }
+
+/* Footer: lay the single link list out as two columns (Home, About | Projects, Blog) */
+.footer-links-two-columns .rdf-col ul {
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, auto);
+  grid-auto-columns: max-content;
+  column-gap: 3rem;
+}

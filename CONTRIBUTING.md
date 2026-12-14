@@ -94,8 +94,8 @@ The services will be available at the following URLs:
 | Service                 | URL              |
 | ----------------------- | ---------------- |
 | App                     | `localhost:3000` |
-| React Email             | `localhost:3001` |
-| Docs                    | `localhost:3002` |
+| React Email             | `localhost:7373` |
+| Docs                    | `localhost:7474` |
 | ESLint Config Inspector | `localhost:7777` |
 | Database                | `localhost:5432` |
 | Redis                   | `localhost:6379` |

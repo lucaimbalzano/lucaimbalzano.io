@@ -2,6 +2,7 @@
 
 import { useTranslations } from '@simbashrd/i18n/client'
 import { useTheme } from 'next-themes'
+import { useSyncExternalStore } from 'react'
 
 import RidgelineDitherFooter, {
   type RidgelineSocialIcon
@@ -47,10 +48,23 @@ const SOCIAL_ICONS: Record<string, RidgelineSocialIcon> = {
   LinkedIn: 'linkedin'
 }
 
+const noop = () => {
+  // Nothing to unsubscribe from
+}
+const subscribe = () => noop
+
 const Footer = () => {
   const t = useTranslations()
   const { resolvedTheme } = useTheme()
-  const isLight = resolvedTheme === 'light'
+  // The server cannot know the theme and renders the dark palette. React keeps
+  // server-rendered styles during hydration, so the light palette is only
+  // applied in a second render, once this flips to true on the client.
+  const isClient = useSyncExternalStore(
+    subscribe,
+    () => true,
+    () => false
+  )
+  const isLight = isClient && resolvedTheme === 'light'
 
   const columns = [
     {
@@ -58,13 +72,6 @@ const Footer = () => {
       links: FOOTER_LINKS.flatMap((list) =>
         list.links.map((link) => ({ label: t(`layout.${link.key}`), href: link.href }))
       )
-    },
-    {
-      title: t('homepage.about-me.connect'),
-      links: [
-        ...SOCIAL_LINKS.map((link) => ({ label: link.title, href: link.href })),
-        { label: 'Email', href: 'mailto:me@lucaimbalzano.io' }
-      ]
     }
   ]
 
@@ -89,6 +96,7 @@ const Footer = () => {
       seed={23}
       maxWidth='64rem'
       height='620px'
+      className='footer-links-two-columns'
       fontFamily='inherit'
       monoFamily='var(--font-geist-mono), ui-monospace, Menlo, monospace'
     />
