@@ -17,7 +17,11 @@ const LocaleSwitcher = () => {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant='ghost' className='size-9 p-0' aria-label={t('layout.change-language')}>
+        <Button
+          variant='ghost'
+          className='focus-visible:bg-accent size-9 p-0 focus-visible:ring-0 focus-visible:ring-offset-0'
+          aria-label={t('layout.change-language')}
+        >
           <LanguagesIcon className='size-4' />
         </Button>
       </DropdownMenuTrigger>

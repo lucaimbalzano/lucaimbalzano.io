@@ -13,6 +13,7 @@ import ItemGrid from './item-grid'
 import LinkCard from './link-card'
 import Logo from './logo'
 import ObsidianGraph from './obsidian-graph'
+import SocialLinks from './social-links'
 import Table from './table'
 import TreeView from './tree-view'
 import Video from './video'
@@ -65,6 +66,7 @@ const components = {
   Video,
   LinkCard,
   Logo,
+  SocialLinks,
   TreeView,
   Kbd
 }

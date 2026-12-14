@@ -1,7 +1,7 @@
-import { type IconType, SiGithub, SiInstagram, SiX } from '@icons-pack/react-simple-icons'
+import { type IconType, SiGithub, SiX } from '@icons-pack/react-simple-icons'
 import { FlameIcon, PencilIcon, UserCircleIcon } from 'lucide-react'
 
-import { SITE_GITHUB_URL, SITE_INSTAGRAM_URL, SITE_X_URL } from '@/lib/constants'
+import { SITE_GITHUB_URL, SITE_X_URL } from '@/lib/constants'
 
 type SocialLinks = Array<{
   href: string
@@ -37,7 +37,6 @@ export const FOOTER_LINKS = [
     id: 1,
     links: [
       { href: '/', key: 'home' },
-      { href: '/blog', key: 'blog' },
       { href: '/about', key: 'about' }
     ]
   },
@@ -45,17 +44,9 @@ export const FOOTER_LINKS = [
     id: 2,
     links: [
       // { href: '/uses', key: 'uses' },
-      { href: '/projects', key: 'projects' }
+      { href: '/projects', key: 'projects' },
+      { href: '/blog', key: 'blog' }
       // { href: 'https://links.honghong.me', key: 'links' }
-    ]
-  },
-  {
-    id: 3,
-    links: [
-      // { href: SITE_FACEBOOK_URL, key: 'facebook' },
-      { href: SITE_INSTAGRAM_URL, key: 'instagram' },
-      { href: SITE_GITHUB_URL, key: 'github' }
-      // { href: SITE_YOUTUBE_URL, key: 'youtube' }
     ]
   }
 ] as const
@@ -71,11 +62,6 @@ export const SOCIAL_LINKS: SocialLinks = [
   //   title: 'Facebook',
   //   icon: SiFacebook
   // },
-  {
-    href: SITE_INSTAGRAM_URL,
-    title: 'Instagram',
-    icon: SiInstagram
-  },
   {
     href: SITE_X_URL,
     title: 'X',

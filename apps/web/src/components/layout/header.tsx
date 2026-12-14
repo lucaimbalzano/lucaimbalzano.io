@@ -38,8 +38,8 @@ const Header = () => {
   return (
     <motion.header
       className={cn(
-        'bg-background/30 shadow-xs fixed inset-x-0 top-0 z-40 mx-auto flex h-[60px] items-center justify-between px-8 pb-2 pt-2 saturate-100 backdrop-blur-[10px] transition-colors',
-        isScrolled && 'bg-background/10'
+        'bg-background/30 fixed inset-x-0 top-0 z-40 mx-auto flex h-[60px] items-center justify-between px-8 pb-2 pt-2 saturate-100 backdrop-blur-[10px] transition-colors',
+        isScrolled && 'bg-background/10 shadow-xs'
       )}
       initial={{
         y: -100

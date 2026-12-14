@@ -1,6 +1,6 @@
 {
   "about": {
-    "description": "你好！👋🏽 <br />我是 Lucas Imbalzano，一名熱愛系統設計的軟體工程師，我的使命是將天空 ☁️ 帶回地球 🌎。",
+    "description": "你好！👋🏽 <br />我是 F. Luca Imbalzano，一位富有遠見與戰略思維的人，我的使命是將天空 ☁️ 帶回地球 🌎。",
     "title": "關於"
   },
   "admin": {
@@ -142,6 +142,7 @@
       "title": "關於我"
     },
     "get-in-touch": {
+      "cta": "寫信給我",
       "description": "隨時聯絡我！",
       "image-alt": "我坐在辦公桌前寫程式",
       "title": "有關 Next.js 的任何問題？"
@@ -193,8 +194,8 @@
     "link-to-section": "連結至章節"
   },
   "metadata": {
-    "site-description": "Lucas Imbalzano • 學生 • 全端工程師",
-    "site-title": "Lucas Imbalzano 一名全端工程師"
+    "site-description": "Luca Imbalzano • 學生 • 全端工程師",
+    "site-title": "Luca Imbalzano 一名全端工程師"
   },
   "not-found": "找不到頁面！",
   "projects": {

@@ -6,6 +6,8 @@ import { cn } from '@simbashrd/utils'
 import { motion, useInView } from 'motion/react'
 import { useRef } from 'react'
 
+import ScrambleText from '@/components/mdx/scramble-text'
+
 import Link from '../link'
 
 import CodingHours from './coding-hours'
@@ -55,7 +57,7 @@ const AboutMe = () => {
           duration: 0.3
         }}
       >
-        {t('homepage.about-me.title')}
+        <ScrambleText text={t('homepage.about-me.title')} repeat />
       </motion.h2>
       <motion.div
         className='mt-12 grid gap-4 md:grid-cols-2'
@@ -84,7 +86,10 @@ const AboutMe = () => {
         </div>
       </motion.div>
       <div className='my-8 flex items-center justify-center'>
-        <Link href='/about' className={cn(buttonVariants({ variant: 'outline' }), 'rounded-xl')}>
+        <Link
+          href='/about'
+          className={cn(buttonVariants({ variant: 'outline' }), 'rounded-xl px-6')}
+        >
           {t('homepage.about-me.more')}
         </Link>
       </div>

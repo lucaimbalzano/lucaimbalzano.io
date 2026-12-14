@@ -13,7 +13,6 @@ import SelectedProjects from '@/components/home/selected-projects'
 import {
   SITE_FACEBOOK_URL,
   SITE_GITHUB_URL,
-  SITE_INSTAGRAM_URL,
   SITE_KEYWORDS,
   SITE_NAME,
   SITE_URL,
@@ -72,7 +71,7 @@ const Page = async (props: PageProps) => {
       '@type': 'Person',
       name: SITE_NAME,
       url: SITE_URL,
-      sameAs: [SITE_FACEBOOK_URL, SITE_INSTAGRAM_URL, SITE_X_URL, SITE_GITHUB_URL, SITE_YOUTUBE_URL]
+      sameAs: [SITE_FACEBOOK_URL, SITE_X_URL, SITE_GITHUB_URL, SITE_YOUTUBE_URL]
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
@@ -92,8 +91,8 @@ const Page = async (props: PageProps) => {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Hero />
-      <div className='m-5 p-8'>
-        <ScrollSentences sentence={scrollSentences} textSize='text-2xl' />
+      <div className='relative left-1/2 my-5 w-[min(1200px,calc(100vw-2rem))] -translate-x-1/2 py-8'>
+        <ScrollSentences sentence={scrollSentences} textSize='text-3xl sm:text-4xl' />
       </div>
       <SelectedProjects />
       <AboutMe />

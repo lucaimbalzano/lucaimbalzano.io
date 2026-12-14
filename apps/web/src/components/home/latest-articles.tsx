@@ -8,6 +8,7 @@ import { ArrowUpRightIcon, PencilIcon } from 'lucide-react'
 import { motion, useInView } from 'motion/react'
 import { useRef } from 'react'
 
+import ScrambleText from '@/components/mdx/scramble-text'
 import { useFormattedDate } from '@/hooks/use-formatted-date'
 import { api } from '@/trpc/react'
 
@@ -61,7 +62,7 @@ const LatestArticles = () => {
           duration: 0.3
         }}
       >
-        {t('homepage.latest-articles.title')}
+        <ScrambleText text={t('homepage.latest-articles.title')} repeat />
       </motion.h2>
       <motion.div
         className='mt-12 grid gap-4 md:grid-cols-2'
@@ -88,7 +89,7 @@ const LatestArticles = () => {
             buttonVariants({
               variant: 'outline'
             }),
-            'rounded-xl'
+            'rounded-xl px-6'
           )}
         >
           {t('homepage.latest-articles.more')}

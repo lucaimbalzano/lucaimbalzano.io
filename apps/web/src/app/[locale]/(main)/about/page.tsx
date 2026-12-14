@@ -6,12 +6,12 @@ import { getTranslations, setRequestLocale } from '@simbashrd/i18n/server'
 import { allPages } from 'content-collections'
 import { notFound } from 'next/navigation'
 
+import FireSphereBackground from '@/components/fire-sphere-background'
 import Mdx from '@/components/mdx'
 import PageTitle from '@/components/page-title'
 import {
   SITE_FACEBOOK_URL,
   SITE_GITHUB_URL,
-  SITE_INSTAGRAM_URL,
   SITE_NAME,
   SITE_URL,
   SITE_X_URL,
@@ -83,7 +83,7 @@ const Page = async (props: PageProps) => {
       name: SITE_NAME,
       description: t('metadata.site-description'),
       url: SITE_URL,
-      sameAs: [SITE_FACEBOOK_URL, SITE_INSTAGRAM_URL, SITE_X_URL, SITE_GITHUB_URL, SITE_YOUTUBE_URL]
+      sameAs: [SITE_FACEBOOK_URL, SITE_X_URL, SITE_GITHUB_URL, SITE_YOUTUBE_URL]
     }
   }
 
@@ -99,8 +99,11 @@ const Page = async (props: PageProps) => {
         type='application/ld+json'
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <PageTitle title={title} description={description} />
-      <Mdx code={code} />
+      <FireSphereBackground />
+      <div className='about-page'>
+        <PageTitle title={title} description={description} nebula={false} />
+        <Mdx code={code} />
+      </div>
     </>
   )
 }

@@ -8,6 +8,8 @@ import { ArrowUpRightIcon, LightbulbIcon } from 'lucide-react'
 import { motion, useInView } from 'motion/react'
 import { useRef } from 'react'
 
+import ScrambleText from '@/components/mdx/scramble-text'
+
 import Link from '../link'
 
 const variants = {
@@ -58,7 +60,7 @@ const SelectedProjects = () => {
           duration: 0.3
         }}
       >
-        {t('homepage.selectedProjects.title')}
+        <ScrambleText text={t('homepage.selectedProjects.title')} repeat />
       </motion.h2>
       <motion.div
         className='mt-12 grid gap-4 md:grid-cols-2'
@@ -85,7 +87,7 @@ const SelectedProjects = () => {
             buttonVariants({
               variant: 'outline'
             }),
-            'rounded-xl'
+            'rounded-xl px-6'
           )}
         >
           {t('homepage.selectedProjects.more')}

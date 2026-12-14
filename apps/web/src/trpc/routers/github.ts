@@ -14,7 +14,11 @@ export const githubRouter = createTRPCRouter({
   getRepoStars: publicProcedure.query(async ({ ctx }) => {
     const ip = getIp(ctx.headers)
 
-    const { success } = await ratelimit.limit(getKey(ip))
+    // A public star count should still load when the rate-limit store is unreachable.
+    const success = await ratelimit
+      .limit(getKey(ip))
+      .then((result) => result.success)
+      .catch(() => true)
 
     if (!success) throw new TRPCError({ code: 'TOO_MANY_REQUESTS' })
 

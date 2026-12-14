@@ -1,6 +1,6 @@
 {
   "about": {
-    "description": "Hello there! 👋🏽  <br />I am Lucas Imbalzano, a Software Engineer who loves System Design, my mission is to bring back the Sky ☁️ on the Earth 🌎",
+    "description": "Hello there! 👋🏽  <br />I am F. Luca Imbalzano, a Visionary and Strategic Mind, my mission is to bring back the Sky ☁️ on the Earth 🌎",
     "title": "About"
   },
   "admin": {
@@ -137,14 +137,15 @@
       "connect": "Connect",
       "fav-framework": "Fav. framework",
       "location": "Rome, Italy",
-      "more": "Know more about me",
+      "more": "Know more",
       "stacks": "Stacks",
       "title": "About Me"
     },
     "get-in-touch": {
-      "description": "Feel free to reach out to me!",
+      "cta": "Write me",
+      "description": "The world will try to dim you. Don't let it. Write me, and let's make sure your fire keeps burning.",
       "image-alt": "Me sit in front of my desk and coding",
-      "title": "Any question?"
+      "title": "Never let your soul-flame go out."
     },
     "hero": {
       "line-one-accent": "sky",
@@ -154,12 +155,12 @@
     },
     "latest-articles": {
       "card": "Article",
-      "more": "See all articles",
+      "more": "See All",
       "title": "Latest Articles"
     },
     "selectedProjects": {
       "card": "Project",
-      "more": "See all project",
+      "more": "All Projects",
       "title": "Selected Projects"
     }
   },
@@ -193,8 +194,8 @@
     "link-to-section": "Link to section"
   },
   "metadata": {
-    "site-description": "Lucas Imbalzano • Software Engineer • Cloud Architecture",
-    "site-title": "Lucas Imbalzano - Cloud Architect"
+    "site-description": "Luca Imbalzano • Visionary • Strategic Thinker",
+    "site-title": "Luca Imbalzano"
   },
   "not-found": "Page Not Found!",
   "projects": {

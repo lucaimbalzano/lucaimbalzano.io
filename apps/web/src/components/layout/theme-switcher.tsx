@@ -18,7 +18,7 @@ const ThemeSwitcher = () => {
       <DropdownMenuTrigger asChild>
         <Button
           variant='ghost'
-          className='size-9 p-0'
+          className='focus-visible:bg-accent size-9 p-0 focus-visible:ring-0 focus-visible:ring-offset-0'
           aria-label={t('theme-toggle.toggle-theme')}
           data-testid='theme-toggle'
         >

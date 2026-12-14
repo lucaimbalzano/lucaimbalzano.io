@@ -1,6 +1,6 @@
 'use client'
 
-import { SiFacebook, SiGithub, SiInstagram, SiX, SiYoutube } from '@icons-pack/react-simple-icons'
+import { SiFacebook, SiGithub, SiX, SiYoutube } from '@icons-pack/react-simple-icons'
 import { useTranslations } from '@simbashrd/i18n/client'
 import {
   Button,
@@ -21,13 +21,7 @@ import { signOut, useSession } from 'next-auth/react'
 import { Fragment, useCallback, useEffect, useState } from 'react'
 
 import { useCopyToClipboard } from '@/hooks/use-copy-to-clipboard'
-import {
-  SITE_FACEBOOK_URL,
-  SITE_GITHUB_URL,
-  SITE_INSTAGRAM_URL,
-  SITE_X_URL,
-  SITE_YOUTUBE_URL
-} from '@/lib/constants'
+import { SITE_FACEBOOK_URL, SITE_GITHUB_URL, SITE_X_URL, SITE_YOUTUBE_URL } from '@/lib/constants'
 import { useDialogsStore } from '@/store/dialogs'
 
 type Groups = Array<{
@@ -134,13 +128,6 @@ const CommandMenu = () => {
           }
         },
         {
-          title: 'Instagram',
-          icon: <SiInstagram className='mr-3 size-4' />,
-          onSelect: () => {
-            openLink(SITE_INSTAGRAM_URL)
-          }
-        },
-        {
           title: 'X',
           icon: <SiX className='mr-3 size-4' />,
           onSelect: () => {
@@ -162,7 +149,7 @@ const CommandMenu = () => {
     <>
       <Button
         variant='ghost'
-        className='size-9 p-0'
+        className='focus-visible:bg-accent size-9 p-0 focus-visible:ring-0 focus-visible:ring-offset-0'
         onClick={() => {
           setIsOpen(true)
         }}

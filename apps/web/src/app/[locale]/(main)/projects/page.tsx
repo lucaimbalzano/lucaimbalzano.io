@@ -91,7 +91,7 @@ const Page = async (props: PageProps) => {
         type='application/ld+json'
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <PageTitle title={title} description={description} />
+      <PageTitle title={title} description={description} nebula={false} />
       <ProjectCards projects={projects} />
     </>
   )

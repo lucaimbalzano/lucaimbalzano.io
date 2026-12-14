@@ -12,10 +12,14 @@ const TICK = 1 / 20 // glyph change rate, 20 fps
 
 type ScrambleTextProps = {
   text: string
+  /** Replay the effect every time the text scrolls into view (default: once) */
+  repeat?: boolean
+  /** Extra seconds of noise before the first character settles (default 0) */
+  delay?: number
 }
 
 const ScrambleText = (props: ScrambleTextProps) => {
-  const { text } = props
+  const { text, repeat = false, delay = 0 } = props
   const ref = useRef<HTMLSpanElement>(null)
   const [display, setDisplay] = useState(text)
 
@@ -27,10 +31,10 @@ const ScrambleText = (props: ScrambleTextProps) => {
     let raf = 0
     let started = false
     const chars = Array.from(new Intl.Segmenter().segment(text), (s) => s.segment)
-    const settle = chars.map((_, i) => LEAD + i * IN + Math.random() * JITTER)
-    const end = Math.max(...settle)
 
     const run = () => {
+      const settle = chars.map((_, i) => LEAD + delay + i * IN + Math.random() * JITTER)
+      const end = Math.max(...settle)
       const start = performance.now()
       let lastTick = -1
       const frame = (now: number) => {
@@ -54,9 +58,15 @@ const ScrambleText = (props: ScrambleTextProps) => {
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (!entry?.isIntersecting || started) return
+        if (!entry?.isIntersecting) {
+          // Left the viewport: arm the effect for the next time it scrolls in
+          if (repeat) started = false
+          return
+        }
+        if (started) return
         started = true
-        observer.disconnect()
+        if (!repeat) observer.disconnect()
+        cancelAnimationFrame(raf)
         run()
       },
       { threshold: 0.6 }
@@ -67,7 +77,7 @@ const ScrambleText = (props: ScrambleTextProps) => {
       observer.disconnect()
       cancelAnimationFrame(raf)
     }
-  }, [text])
+  }, [text, repeat, delay])
 
   return (
     <>

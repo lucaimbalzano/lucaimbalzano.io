@@ -10,6 +10,13 @@ export default simbashrd(
     testingLibrary: true
   },
   {
+    // Vendored components, kept as shipped
+    ignores: [
+      'src/components/crystalized-ball/crystalized-ball.jsx',
+      'src/components/ui/ridgeline-dither-footer.tsx'
+    ]
+  },
+  {
     files: [GLOB_E2E],
     rules: {
       'playwright/expect-expect': [
